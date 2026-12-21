@@ -1,0 +1,7 @@
+model,errors,CT→MR (false MR),MR→CT (missed MR),patients involved,series involved,errors in CMB-OV,errors in CMB-CRC
+Logistic Regression,40,26,14,18,35,15,25
+Random Forest,56,34,22,26,49,20,36
+SVM (RBF),35,15,20,14,27,6,29
+Small CNN (scratch),68,40,28,22,51,28,40
+ResNet18 features + LR,15,5,10,6,10,4,11
+ResNet18 fine-tuned,10,1,9,4,4,0,10

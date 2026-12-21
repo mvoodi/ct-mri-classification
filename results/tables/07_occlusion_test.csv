@@ -1,0 +1,7 @@
+input,model,accuracy,balanced_accuracy,recall_MR,specificity_CT,roc_auc
+original,ResNet18 fine-tuned,0.9988,0.9992,0.9983,1.0,1.0
+original,"SVM (RBF), hand-crafted",0.9906,0.99,0.9916,0.9884,0.9988
+body only,ResNet18 fine-tuned,0.9965,0.9953,0.9983,0.9922,0.9999
+body only,"SVM (RBF), hand-crafted",0.9485,0.962,0.9279,0.9961,0.9955
+background only,ResNet18 fine-tuned,0.7939,0.7293,0.8926,0.5659,0.9219
+background only,"SVM (RBF), hand-crafted",0.3607,0.5408,0.0856,0.9961,0.4556

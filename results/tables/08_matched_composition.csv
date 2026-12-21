@@ -1,0 +1,5 @@
+modality,collection,patients,series,slices
+CT,CMB-CRC,19,95,182
+CT,CMB-OV,19,159,297
+MR,CMB-CRC,13,254,1256
+MR,CMB-OV,1,8,40

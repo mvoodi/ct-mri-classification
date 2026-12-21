@@ -1,0 +1,7 @@
+,count
+series with >1 Modality value,0
+series with >1 PatientID,0
+duplicate SOPInstanceUID (files),0
+series: StudyDescription suggests CT but Modality=MR,0
+series: StudyDescription suggests MR but Modality=CT,0
+series: StudyDescription uninformative,53

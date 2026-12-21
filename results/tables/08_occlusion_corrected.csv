@@ -1,0 +1,7 @@
+input,model,balanced_accuracy,recall_MR,specificity_CT,roc_auc,errors,n,ci
+original,ResNet18 fine-tuned,0.9992,0.9983,1.0,1.0,1,843,"[0.998, 1.000]"
+original,SVM (RBF),0.9958,0.9916,1.0,0.9999,5,843,"[0.992, 1.000]"
+body only,ResNet18 fine-tuned,0.9992,0.9983,1.0,1.0,1,843,"[0.998, 1.000]"
+body only,SVM (RBF),0.9723,0.9445,1.0,0.9994,33,843,"[0.964, 0.982]"
+background only,ResNet18 fine-tuned,0.9486,0.9092,0.9879,0.9965,57,843,"[0.892, 0.963]"
+background only,SVM (RBF),0.535,0.0739,0.996,0.9228,552,843,"[0.520, 0.548]"

@@ -1,0 +1,9 @@
+,,patients,patients,series,series,slices,slices
+modality,,CT,MR,CT,MR,CT,MR
+split,collection,,,,,,
+test,CMB-CRC,4,3,32,120,96,596
+test,CMB-OV,4,0,54,0,162,0
+train,CMB-CRC,11,8,116,221,347,1088
+train,CMB-OV,11,0,286,0,822,0
+val,CMB-CRC,4,3,77,50,228,249
+val,CMB-OV,4,1,108,11,324,55

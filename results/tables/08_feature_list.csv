@@ -1,0 +1,8 @@
+group,count,features,definition
+Intensity statistics,10,"mean, std, median, p5, p25, p75, p95, skew, kurtosis, entropy","global mean, SD, median, percentiles, skewness, kurtosis, entropy"
+Dark / bright share,2,"frac_dark, frac_bright",share of pixels < 0.05 and > 0.95
+Foreground statistics,3,"body_mean, body_std, body_frac","mean, SD and area share of pixels > 0.1"
+Histogram,16,"hist_0, hist_1, hist_2, hist_3, hist_4, hist_5, hist_6, hist_7, hist_8, hist_9, hist_10, hist_11, hist_12, hist_13, hist_14, hist_15","16 equal bins on [0, 1]"
+GLCM texture,8,"glcm_contrast_1, glcm_contrast_3, glcm_homogeneity_1, glcm_homogeneity_3, glcm_energy_1, glcm_energy_3, glcm_correlation_1, glcm_correlation_3","contrast, homogeneity, energy, correlation at distances 1 and 3 (8 grey levels, 0° and 90°)"
+LBP texture,10,"lbp_0, lbp_1, lbp_2, lbp_3, lbp_4, lbp_5, lbp_6, lbp_7, lbp_8, lbp_9","uniform LBP, P = 8, R = 1"
+Edges,2,"edge_density, grad_mean",share of Sobel gradient > 0.1; mean gradient

@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+data_prepared/*.npy
+data_prepared/cache_08/
+data_external/dicom/
+data_external/*.npy

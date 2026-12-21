@@ -1,0 +1,26 @@
+,% missing in CT,% missing in MR
+Modality,0.0,0.0
+PatientID,0.0,0.0
+StudyInstanceUID,0.0,0.0
+SeriesInstanceUID,0.0,0.0
+SOPInstanceUID,0.0,0.0
+SeriesDescription,0.0,0.2
+StudyDescription,5.1,0.0
+BodyPartExamined,29.3,17.9
+ImageType,0.0,0.0
+Manufacturer,0.0,0.0
+ManufacturerModelName,0.7,0.0
+SliceThickness,0.0,0.0
+SpacingBetweenSlices,71.6,23.1
+PixelSpacing,0.0,0.0
+ImagePositionPatient(z),0.0,0.0
+ImageOrientationPatient,0.0,0.0
+InstanceNumber,0.0,0.0
+KVP (CT),0.0,100.0
+MagneticFieldStrength (MR),100.0,0.0
+EchoTime (MR),100.0,0.0
+RepetitionTime (MR),100.0,0.0
+ConvolutionKernel (CT),3.3,100.0
+ContrastBolusAgent,100.0,100.0
+PatientSex,0.0,0.0
+PatientAge,70.4,50.9

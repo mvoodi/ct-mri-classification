@@ -1,0 +1,6 @@
+reject_reason,CT,MR,total
+KEPT,718,447,1165
+scout / localizer,139,22,161
+too few slices (<10),2,10,12
+colour image (screenshot / report),1,1,2
+secondary capture,2,0,2

@@ -1,0 +1,43 @@
+modality,model_name,CMB-CRC,CMB-OV
+CT,(empty),0,4
+CT,Aquilion,0,4
+CT,Aquilion Lightning,16,0
+CT,Aquilion ONE,31,0
+CT,Aquilion PRIME,24,31
+CT,Aquilion Prime SP,36,0
+CT,Biograph16_Horizon 3R,1,0
+CT,Biograph64_mCT 4R,6,0
+CT,Cartesion Prime,0,2
+CT,Discovery CT,0,37
+CT,Discovery CT750 HD,9,0
+CT,Discovery IQ,3,0
+CT,Incisive CT,7,0
+CT,LightSpeed VCT,8,76
+CT,LightSpeed16,7,32
+CT,NeuViz 64 En,2,0
+CT,Optima CT540,6,0
+CT,Optima CT660,41,9
+CT,Revolution Apex,0,9
+CT,Revolution CT,0,95
+CT,Revolution EVO,76,26
+CT,SCENARIA View,0,149
+CT,SOMATOM Definition AS,39,59
+CT,SOMATOM Definition Edge,7,0
+CT,SOMATOM Definition Flash,0,5
+CT,SOMATOM go.Top,0,5
+MR,Aera,38,0
+MR,Avanto,36,0
+MR,DISCOVERY MR750w,5,0
+MR,Espree,0,11
+MR,Galan 3T,1,0
+MR,IMPAX,2,0
+MR,Ingenia,102,0
+MR,Ingenia Ambition X,37,0
+MR,MAGNETOM Aera,32,0
+MR,MAGNETOM Skyra,23,0
+MR,Optima MR450w,18,0
+MR,SIGNA Artist,18,0
+MR,Signa HDxt,16,0
+MR,Titan,56,0
+MR,Titan3T,10,0
+MR,Verio,75,0

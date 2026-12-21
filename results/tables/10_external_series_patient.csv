@@ -1,0 +1,7 @@
+model,series wrong,series bal. acc.,MR patients with all series correct,CT patients with all series correct
+Logistic Regression,3 of 701,0.9957,114 of 116,179 of 180
+Random Forest,4 of 701,0.9943,112 of 116,180 of 180
+SVM (RBF),5 of 701,0.9928,111 of 116,180 of 180
+ResNet18 features + LR,4 of 701,0.9943,113 of 116,180 of 180
+ResNet18 fine-tuned,2 of 701,0.9971,114 of 116,180 of 180
+Small CNN (scratch),1 of 701,0.9986,115 of 116,180 of 180

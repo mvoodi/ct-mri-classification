@@ -1,0 +1,3 @@
+,patients CT,patients MR,series CT,series MR,slices
+"all patients (CV, OOF)",38,15,673,402,3967
+hold-out test,8,3,86,120,854

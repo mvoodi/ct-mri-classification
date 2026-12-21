@@ -1,0 +1,17 @@
+modality,manufacturer,CMB-CRC,CMB-OV,All
+CT,Canon Medical Systems,0,2,2
+CT,FUJIFILM Healthcare Corporation,0,149,149
+CT,GE MEDICAL SYSTEMS,150,284,434
+CT,NMS,2,0,2
+CT,Philips,7,0,7
+CT,Riverain Technologies,0,4,4
+CT,SIEMENS,53,64,117
+CT,Siemens Healthineers,0,5,5
+CT,TOSHIBA,107,35,142
+MR,GE MEDICAL SYSTEMS,57,0,57
+MR,Philips,128,0,128
+MR,Philips Healthcare,13,0,13
+MR,SIEMENS,149,11,160
+MR,Siemens Healthineers,55,0,55
+MR,TOSHIBA,67,0,67
+All,,788,554,1342

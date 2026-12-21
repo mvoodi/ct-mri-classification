@@ -1,0 +1,6 @@
+collection,modality,patients,studies,series,slices_files,size_GB
+CMB-CRC,CT,20,67,319,45101,26.51
+CMB-CRC,MR,14,33,469,29120,9.52
+CMB-OV,CT,19,70,543,68071,36.95
+CMB-OV,MR,1,1,11,344,0.04
+ALL,ALL,48,171,1342,142636,73.02

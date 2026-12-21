@@ -1,0 +1,3 @@
+shortcut features,accuracy,balanced_accuracy,roc_auc
+matrix size + aspect + black fraction,0.8546,0.8547,0.8725
+... + pixel spacing (metadata),0.904,0.9041,0.9141

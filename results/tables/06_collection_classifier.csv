@@ -1,0 +1,3 @@
+features,task,balanced_accuracy,roc_auc
+Random Forest (hand-crafted),CT slices: CMB-CRC vs CMB-OV (patient-grouped 5-fold),0.5558,0.6177
+ResNet18 features + LR,CT slices: CMB-CRC vs CMB-OV (patient-grouped 5-fold),0.5385,0.5619
