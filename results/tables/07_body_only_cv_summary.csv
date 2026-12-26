@@ -1,5 +1,0 @@
-,accuracy,accuracy,balanced_accuracy,balanced_accuracy,recall_MR,recall_MR,specificity_CT,specificity_CT,roc_auc,roc_auc
-,mean,std,mean,std,mean,std,mean,std,mean,std
-model,,,,,,,,,,
-ResNet18 features + LR · body only,0.9944,0.0044,0.994,0.0047,0.9921,0.0081,0.996,0.0074,0.9998,0.0004
-"SVM (RBF), hand-crafted · body only",0.9867,0.0045,0.9868,0.0055,0.9848,0.0096,0.9888,0.006,0.9982,0.0027

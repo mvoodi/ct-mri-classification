@@ -1,5 +1,0 @@
-model,collection,balanced_accuracy,recall_MR,specificity_CT,errors,n
-"SVM (RBF), hand-crafted · body only",CMB-OV,0.9969,1.0,0.9939,8,1363
-"SVM (RBF), hand-crafted · body only",CMB-CRC,0.9813,0.9834,0.9791,46,2604
-ResNet18 features + LR · body only,CMB-OV,0.9973,1.0,0.9946,7,1363
-ResNet18 features + LR · body only,CMB-CRC,0.9961,0.9922,1.0,15,2604

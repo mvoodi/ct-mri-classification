@@ -1,6 +1,6 @@
-"""extra_checks.py — helpers for notebook 08 (checks added after the supervisor's review).
+"""extra_checks.py — helpers for notebooks 08–10.
 
-1. body_mask / split_body_background : the first background removal (same rule as nb 07);
+1. body_mask / split_body_background : the first, simple background removal;
    raw_body_mask / body_variants     : the corrected removal on raw pixels.
 2. lung_fraction                     : finds CT slices that show lung, to match the body region.
 3. export_variants                   : simulates PNG / JPEG export from the original DICOM pixels
@@ -16,7 +16,7 @@ from scipy import ndimage as ndi
 
 import ctmri
 
-BODY_THRESHOLD = 20      # grey level (0-255) of the normalised slice, as in nb 07
+BODY_THRESHOLD = 20      # grey level (0-255) of the normalised slice, first mask
 EXPORTS = ["PNG, viewer window", "JPEG, quality 30", "PNG, cropped", "PNG, annotations",
            "JPEG + crop + annotations"]
 

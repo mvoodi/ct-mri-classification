@@ -38,7 +38,7 @@ The images are not part of this repository. Main results are summarised under [K
 | `revision_checks.py` | background-only test on the external slices and confidence intervals with 10,000 bootstrap resamples; writes to `results/revision/`, the final tables are in `results/tables/` (`08_*`, `09_*`, `12_*`) |
 | `score_figure.py` | score distributions on clean and windowed external slices (Fig. 8 of the article) |
 | `external_download.py` | downloads the fixed external sample from TCIA (seed 42; can be restarted) |
-| `data_prepared/dataset_index.csv` | **split table**: source DICOM path, patient, series, collection, modality, `fold` (0–4), `split` (train/val/test), geometry |
+| `data_prepared/dataset_index.csv` | **split table**: source DICOM path (relative to the folder with `cmb_ov` and `cmb_crc`), patient, series, collection, modality, `fold` (0–4), `split` (train/val/test), geometry |
 | `data_prepared/patient_split.csv` | patient → fold / split |
 | `data_external/series_plan.json` | the fixed external sample (TCIA series) |
 | `results/tables/` | all result tables (CSV) |
