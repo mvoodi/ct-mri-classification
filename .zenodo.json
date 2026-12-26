@@ -1,0 +1,23 @@
+{
+  "title": "Code for: Shortcut cues in CT/MRI modality classification: a patient-level, confound-controlled evaluation with external validation",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Arykova, Aleksandra",
+      "affiliation": "Department of Computer Science and Engineering, Ala-Too International University, Bishkek, Kyrgyzstan",
+      "orcid": "0009-0005-7247-9828"
+    },
+    {
+      "name": "Zhumabaeva, Dilnaz",
+      "affiliation": "Department of Computer Science and Engineering, Ala-Too International University, Bishkek, Kyrgyzstan",
+      "orcid": "0009-0005-8084-1647"
+    },
+    {
+      "name": "Gaso, Mekia Shigute",
+      "affiliation": "Department of Computer Science and Engineering, Ala-Too International University, Bishkek, Kyrgyzstan",
+      "orcid": "0009-0000-1748-4927"
+    }
+  ],
+  "description": "Code, slice lists and result tables for a patient-level evaluation of CT vs MRI slice classification. The code is released under the MIT License; the slice lists and result tables are released under CC BY 4.0. The images are publicly available from The Cancer Imaging Archive and are not included."
+}

@@ -1,10 +1,10 @@
 input,model,mean ± SD over folds,balanced_accuracy,recall_MR,specificity_CT,roc_auc,errors,n,ci,bal. acc. within CMB-CRC
 "corrected mask, re-normalised",Logistic Regression,0.977 ± 0.009,0.9765,0.9767,0.9764,0.9977,91,3881,"[0.965, 0.985]",0.9747
 "corrected mask, re-normalised",Random Forest,0.970 ± 0.012,0.9699,0.9661,0.9737,0.9971,117,3881,"[0.961, 0.978]",0.9716
-"corrected mask, re-normalised",SVM (RBF),0.975 ± 0.008,0.9748,0.9712,0.9785,0.9968,98,3881,"[0.963, 0.984]",0.975
+"corrected mask, re-normalised",SVM (RBF),0.975 ± 0.008,0.9748,0.9712,0.9785,0.9968,98,3881,"[0.963, 0.983]",0.975
 "corrected mask, re-normalised",ResNet18 features + LR,0.980 ± 0.015,0.9777,0.9697,0.9858,0.9982,87,3881,"[0.967, 0.987]",0.9776
 "same, outer 5 px of the body removed",Logistic Regression,0.957 ± 0.007,0.9551,0.9585,0.9517,0.99,174,3881,"[0.942, 0.966]",0.9453
-"same, outer 5 px of the body removed",Random Forest,0.956 ± 0.009,0.9553,0.9489,0.9616,0.9919,174,3881,"[0.946, 0.965]",0.955
+"same, outer 5 px of the body removed",Random Forest,0.956 ± 0.009,0.9553,0.9489,0.9616,0.9919,174,3881,"[0.945, 0.965]",0.955
 "same, outer 5 px of the body removed",SVM (RBF),0.960 ± 0.012,0.9594,0.956,0.9627,0.9918,158,3881,"[0.948, 0.970]",0.957
-"same, outer 5 px of the body removed",ResNet18 features + LR,0.967 ± 0.019,0.9644,0.9535,0.9753,0.9945,139,3881,"[0.950, 0.977]",0.9628
-outline of the mask only (no grey levels),Random Forest,0.752 ± 0.071,0.7301,0.6143,0.846,0.8184,1056,3881,"[0.673, 0.796]",0.7226
+"same, outer 5 px of the body removed",ResNet18 features + LR,0.967 ± 0.019,0.9644,0.9535,0.9753,0.9945,139,3881,"[0.949, 0.977]",0.9628
+outline of the mask only (no grey levels),Random Forest,0.752 ± 0.071,0.7301,0.6143,0.846,0.8184,1056,3881,"[0.675, 0.795]",0.7226
